@@ -40,6 +40,8 @@ Hulls, engines, guns, turrets, tanks, rocket racks, shields, radars and repair b
 
 | | |
 |:-:|:-:|
+| ![The Stiletto fires its four guns in front of Jupiter](img/stiletto.jpg) | ![A Skua and a Stiletto shooting at each other in front of Jupiter](img/duel.jpg) |
+| The Stiletto, one of the ships that come with the game | Skua against Stiletto: its shield takes the hits |
 | ![The Hangar, where ships are built](img/hangar.jpg) | ![A battle-carrier 1.4 km long](img/carrier.jpg) |
 | The Hangar | A battle-carrier |
 
