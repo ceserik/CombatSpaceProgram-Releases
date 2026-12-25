@@ -17,7 +17,7 @@ Free to download and play
 
 ## Trailer
 
-https://github.com/user-attachments/assets/d76de812-590d-4143-9f77-a74bbdf4ff6f
+https://github.com/user-attachments/assets/2a20cbd5-db68-4633-98a3-e25c7aa699c1
 
 Filmed in the game. [Full quality, 1080p at 60 fps](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.19.0/CombatSpaceProgram-trailer.mp4) (138 MB).
 
