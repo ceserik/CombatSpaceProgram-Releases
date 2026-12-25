@@ -11,7 +11,7 @@
 
 Free to download and play
 
-![A fighter burning its xenon drive](img/hero.jpg)
+![A fighter in front of Jupiter](img/hero.jpg)
 
 </div>
 
@@ -22,8 +22,8 @@ Momentum is conserved, guns recoil and engines push. Every ship is a grid of des
 | | |
 |:-:|:-:|
 | ![An enemy ship going up in flames](img/combat.jpg) | ![Blasts of five kinds side by side](img/explosions.jpg) |
-| The inset shows what your shot broke | Shell, warhead, xenon tank, ammo box, Fusion Core |
-| ![A ship seen through, its nose shot away](img/damage.jpg) | ![Four guided rockets leaving their racks](img/rockets.jpg) |
+| Ammo and fuel burning after a hit | Shell, warhead, xenon tank, ammo box, Fusion Core |
+| ![A ship seen through, two of its turrets shot at](img/damage.jpg) | ![Four guided rockets leaving their racks](img/rockets.jpg) |
 | See through your own ship: red is lost, green still works | Guided rockets, and turrets that shoot them down |
 
 ## Two games, played in rounds
@@ -64,4 +64,4 @@ To play together, everybody needs the same version.
 
 ---
 
-The source code is not public. The game is built with Godot Engine, .NET, LiteNetLib, the B612 font and NASA's star map; their licences are in [LICENSES.txt](LICENSES.txt).
+The source code is not public. The game is built with Godot Engine, .NET, LiteNetLib, the B612 font and NASA's star map and photographs; their licences are in [LICENSES.txt](LICENSES.txt).

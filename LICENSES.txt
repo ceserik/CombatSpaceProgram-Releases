@@ -9,7 +9,7 @@ every copy. They cover those parts, not the game itself.
   4. Parts inside .NET            various, listed one by one
   5. LiteNetLib                   MIT licence, https://github.com/RevenantX/LiteNetLib
   6. B612 font                    SIL Open Font License 1.1
-  7. Star map                     NASA/Goddard Space Flight Center Scientific Visualization Studio
+  7. Star map and photographs     NASA, its centers and STScI
   8. Android app only: AndroidX and Kotlin libraries, Copyright The Android Open Source Project and
      JetBrains s.r.o. and Kotlin contributors, Apache License 2.0 (its text is in section 2); LLVM C++ library,
      Apache License 2.0 with LLVM exceptions
@@ -4409,10 +4409,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 
 ================================================================================
-7. Star map
+7. Star map and photographs
 ================================================================================
 
 stars16k.jpg, stars8k.jpg: "Deep Star Maps 2020" (galactic coordinates, 16k)
 NASA/Goddard Space Flight Center Scientific Visualization Studio, https://svs.gsfc.nasa.gov/4851
 Built from star catalogs: Gaia DR2 (ESA/Gaia/DPAC), Hipparcos-2, Tycho-2.
 Changes: the linear EXR was scaled by 3 (exposure), converted to sRGB and saved as JPEG (16384 x 8192); stars8k.jpg is that image halved (Lanczos).
+
+jupiter.jpg: "Cassini's Best Maps of Jupiter, Cylindrical Map" (PIA07782)
+NASA/JPL/Space Science Institute, https://photojournal.jpl.nasa.gov/catalog/PIA07782
+Changes: resized to 4096 x 2048.
+
+nebula.jpg: put together from these photographs (tools/make_sky.py):
+"Cosmic Cliffs" in the Carina Nebula, James Webb Space Telescope: NASA, ESA, CSA, and STScI
+"Mystic Mountain" in the Carina Nebula, Hubble Space Telescope: NASA, ESA, M. Livio and the Hubble 20th Anniversary Team (STScI)
+"Orion's Dreamy Stars" (PIA13005), Spitzer Space Telescope: NASA/JPL-Caltech
+"Heart and Soul" (PIA13112), Wide-field Infrared Survey Explorer: NASA/JPL-Caltech/UCLA
+Changes: stars taken out, colors softened, faded out at the edges and laid around the sky.
+None of these institutions or people endorses this game.
