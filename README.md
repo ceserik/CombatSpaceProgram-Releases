@@ -19,7 +19,7 @@ Free to download and play
 
 https://github.com/user-attachments/assets/d76de812-590d-4143-9f77-a74bbdf4ff6f
 
-Filmed in the game. [Full quality, 1080p at 60 fps](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.18.0/CombatSpaceProgram-trailer.mp4) (139 MB).
+Filmed in the game. [Full quality, 1080p at 60 fps](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.19.0/CombatSpaceProgram-trailer.mp4) (138 MB).
 
 ## Real physics, real damage
 
@@ -50,6 +50,8 @@ Hulls, engines, guns, turrets, tanks, rocket racks, shields, radars and repair b
 | The Stiletto, one of the ships that come with the game | Skua against Stiletto: its shield takes the hits |
 | ![The Hangar, where ships are built](img/hangar.jpg) | ![A battle-carrier 1.4 km long](img/carrier.jpg) |
 | The Hangar | A battle-carrier |
+| ![A 20 mm round cut open on the workbench: case, powder, tracer, explosive and steel walls](img/rounds.jpg) | ![A rocket cut open on the workbench: motor, warhead, steering and radar](img/rocket-design.jpg) |
+| Your own rounds: pull each part longer or shorter | Your own rockets, down to their radar |
 
 There is a moon to fight over, orbit, land on or crash into.
 
