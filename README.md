@@ -15,14 +15,20 @@ Free to download and play
 
 </div>
 
+## Trailer
+
+https://github.com/user-attachments/assets/d76de812-590d-4143-9f77-a74bbdf4ff6f
+
+Filmed in the game. [Full quality, 1080p at 60 fps](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.18.0/CombatSpaceProgram-trailer.mp4) (139 MB).
+
 ## Real physics, real damage
 
 Momentum is conserved, guns recoil and engines push. Every ship is a grid of destructible cells: rounds punch holes, ammo boxes cook off, and a ship that loses its Fusion Core blows apart.
 
 | | |
 |:-:|:-:|
-| ![An enemy ship going up in flames](img/combat.jpg) | ![Blasts of five kinds side by side](img/explosions.jpg) |
-| Ammo and fuel burning after a hit | Shell, warhead, xenon tank, ammo box, Fusion Core |
+| ![Three fighters fire at an enemy wing in front of Jupiter](img/combat.jpg) | ![An enemy ship breaks apart in a burst of sparks](img/explosions.jpg) |
+| Three fighters attack over the moon | A hit in the right place, and it breaks apart |
 | ![A ship seen through, two of its turrets shot at](img/damage.jpg) | ![Four guided rockets leaving their racks](img/rockets.jpg) |
 | See through your own ship: red is lost, green still works | Guided rockets, and turrets that shoot them down |
 
