@@ -6,7 +6,7 @@ No stupid game rules, only the laws of physics.
 
 This is a multiplayer space shooter where you build your own ship first. Nothing in it has a health bar. A ship is made of 1 m blocks (bigger ones on the really big ships) and it works for as long as the right blocks are still there. Shoot off the thrusters and it can't turn. Hit the ammo and it blows up from the inside.
 
-It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip). There is an Android version as well, but the 0.20 one isn't out yet, and [the old one](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/tag/v0.19.0) can't join 0.20 servers.
+It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip).
 
 https://github.com/user-attachments/assets/2a20cbd5-db68-4633-98a3-e25c7aa699c1
 
