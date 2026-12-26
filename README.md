@@ -1,77 +1,73 @@
-<div align="center">
-
 # Combat Space Program
 
-**Build a ship from a handful of parts, then fly it into a Newtonian dogfight where it breaks apart cell by cell.**
-
-[Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip) ·
-[Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) ·
-[macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip) ·
-[Android](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-android.apk)
-
-Free to download and play
+No stupid game rules, only the laws of physics.
 
 ![A fighter in front of Jupiter](img/hero.jpg)
 
-</div>
+This is a multiplayer space shooter where you build your own ship first. Nothing in it has a health bar. A ship is made of 1 m blocks (bigger ones on the really big ships) and it works for as long as the right blocks are still there. Shoot off the thrusters and it can't turn. Hit the ammo and it blows up from the inside.
 
-## Trailer
+It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip). There is an Android version as well, but the 0.20 one isn't out yet, and [the old one](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/tag/v0.19.0) can't join 0.20 servers.
 
 https://github.com/user-attachments/assets/2a20cbd5-db68-4633-98a3-e25c7aa699c1
 
-Filmed in the game. [Full quality, 1080p at 60 fps](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.19.0/CombatSpaceProgram-trailer.mp4) (138 MB).
+The trailer was filmed in the game. There's also a [1080p60 file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.19.0/CombatSpaceProgram-trailer.mp4), 138 MB.
 
-## Real physics, real damage
+## What the physics does to you
 
-Momentum is conserved, guns recoil and engines push. Every ship is a grid of destructible cells: rounds punch holes, ammo boxes cook off, and a ship that loses its Fusion Core blows apart.
+There is no top speed and nothing slows you down. If you burn towards somebody for ten seconds, you'll need about ten seconds of burning the other way to stop. You will probably find that out while flying past your first target. (X stops the ship for you.)
 
-| | |
-|:-:|:-:|
-| ![Three fighters fire at an enemy wing in front of Jupiter](img/combat.jpg) | ![An enemy ship breaks apart in a burst of sparks](img/explosions.jpg) |
-| Three fighters attack over the moon | A hit in the right place, and it breaks apart |
-| ![A ship seen through, two of its turrets shot at](img/damage.jpg) | ![Four guided rockets leaving their racks](img/rockets.jpg) |
-| See through your own ship: red is lost, green still works | Guided rockets, and turrets that shoot them down |
+Fuel has mass and so does armour, so a ship with thick walls is a slow ship. Guns kick. Shells take time to arrive, which means you aim where the enemy is going to be. A shell that hits a wall digs in until it runs out of energy, and the hole stays there, so the next one through the same hole gets deeper.
 
-## Two games, played in rounds
+![An enemy ship breaks apart in a burst of sparks](img/explosions.jpg)
 
-**Hold the beacon.** The team with more ships inside holds it. Hold it for two minutes in all and the round is yours.
+You also can't see an enemy just because he exists. You need to be close enough to see him with your own eyes, or have him on radar, and a running engine shows up on radar from much further away. You can shut your reactor down and drift in dark, if you're patient.
 
-**Escort.** One team brings a convoy of armored cargo ships to a jump gate 40 km away, the other has to stop most of them. Their motors sit deep inside the hull: get right behind one and shoot up its exhaust.
+Press V to look through your own hull. Green still works, red is gone.
 
-Play alone against bots, on the official server, or host a match for your friends straight from the menu, with no router setup.
+![A ship seen through, two of its turrets shot at](img/damage.jpg)
 
-## Design your own ship
+To be fair, the shields are made up, and the engines are a lot better than anything NASA has.
 
-Hulls, engines, guns, turrets, tanks, rocket racks, shields, radars and repair bays, all in any size you like, from 30 m fighters to carriers over a kilometer long.
+## Building
 
-| | |
-|:-:|:-:|
-| ![The Stiletto fires its four guns in front of Jupiter](img/stiletto.jpg) | ![A Skua and a Stiletto shooting at each other in front of Jupiter](img/duel.jpg) |
-| The Stiletto, one of the ships that come with the game | Skua against Stiletto: its shield takes the hits |
-| ![The Hangar, where ships are built](img/hangar.jpg) | ![A battle-carrier 1.4 km long](img/carrier.jpg) |
-| The Hangar | A battle-carrier |
-| ![A 20 mm round cut open on the workbench: case, powder, tracer, explosive and steel walls](img/rounds.jpg) | ![A rocket cut open on the workbench: motor, warhead, steering and radar](img/rocket-design.jpg) |
-| Your own rounds: pull each part longer or shorter | Your own rockets, down to their radar |
+![The Hangar, where ships are built](img/hangar.jpg)
 
-There is a moon to fight over, orbit, land on or crash into.
+There are only about a dozen kinds of parts, but you can stretch them to whatever size you want. The same gun part makes a 20 mm cannon or an 800 mm one. The smallest ship in the game is a fighter you can lose in a few seconds, the biggest is this thing, 1.4 km long:
 
-![A fighter over the moon](img/moon.jpg)
+![A battle-carrier 1.4 km long](img/carrier.jpg)
 
-## Install
+What stops you from putting fifty guns on a fighter is the reactor. It makes a fixed amount of power and everything on board wants some of it. You only meet ships with about as much reactor as yours, so nobody is going to bring the carrier to a fighter match.
 
-Everything is under [Releases](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest). There is no installer: unpack the zip and start the game. HOW-TO-PLAY.txt inside has the controls and the rules.
+You can go as far as designing the ammunition. This is a 20 mm round cut open, and you can pull on every part of it. More powder makes it faster, thinner walls leave more room for explosive but it won't get through much armour.
 
-- **Windows:** start `CombatSpaceProgram.exe`. The game is not signed, so Windows may say it protected your PC: click More info, then Run anyway.
-- **Linux:** start `CombatSpaceProgram.x86_64`. If it does not start, run `chmod +x CombatSpaceProgram.x86_64` first.
-- **macOS:** the first time, right-click the app and choose Open. If macOS says it is damaged, run `xattr -cr` on it in Terminal.
-- **Android 8 or newer:** open the APK on the phone and allow apps from this source.
+![A 20 mm round cut open on the workbench](img/rounds.jpg)
 
-To play together, everybody needs the same version.
+Rockets work the same way. If you'd rather just shoot something, there are ready-made ships in the menu, and ships other players have shared.
 
-## Problems and ideas
+![A Skua and a Stiletto shooting at each other in front of Jupiter](img/duel.jpg)
 
-[Write an issue](https://github.com/ceserik/CombatSpaceProgram-Releases/issues). Say which version and system you have.
+## Game modes
 
----
+The normal one is deathmatch between two teams. The first team to get three kills per player wins, so 18 kills in a 3 v 3. When you die you get a new ship after 5 seconds.
 
-The source code is not public. The game is built with Godot Engine, .NET, LiteNetLib, the B612 font and NASA's star map and photographs; their licences are in [LICENSES.txt](LICENSES.txt).
+In Escort one team flies cargo ships to a jump gate 40 km away and the other team tries to stop them. The cargo ships are very hard to kill from the front. Get behind one and shoot into the exhaust.
+
+You can play deathmatch offline against bots, join the official server, or host a game for friends from the menu. You don't need to set up port forwarding for that. Test flight is there too, for trying out a ship, or for shooting at it to see what happens.
+
+## Installing
+
+Unzip it and run it, there's no installer. The controls are in HOW-TO-PLAY.txt, and F1 shows them in the game.
+
+Windows will probably complain that it doesn't know the program, because the game isn't signed. Click More info and then Run anyway.
+
+On macOS, right-click the app the first time and choose Open. If it claims the app is damaged, run `xattr -cr` on it in Terminal.
+
+If nothing happens on Linux, do `chmod +x CombatSpaceProgram.x86_64`.
+
+Everyone in a match needs the same version of the game.
+
+## Something broken?
+
+[Open an issue](https://github.com/ceserik/CombatSpaceProgram-Releases/issues) and say which version you have and what system you're on. Ideas are welcome there too.
+
+The source isn't public. The game uses Godot, .NET, LiteNetLib, the B612 font and star maps and photos from NASA, see [LICENSES.txt](LICENSES.txt).
