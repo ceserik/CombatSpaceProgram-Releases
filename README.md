@@ -8,9 +8,9 @@ This is a multiplayer space shooter where you build your own ship first. Nothing
 
 It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip).
 
-https://github.com/user-attachments/assets/2a20cbd5-db68-4633-98a3-e25c7aa699c1
+https://github.com/user-attachments/assets/2f151a47-f48d-45ca-8c58-9f309b523eff
 
-The trailer was filmed in the game. There's also a [1080p60 file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.19.0/CombatSpaceProgram-trailer.mp4), 138 MB.
+The trailer was filmed in the game. There's also a [1080p60 file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.20.0/CombatSpaceProgram-trailer.mp4), 172 MB.
 
 ## What the physics does to you
 
