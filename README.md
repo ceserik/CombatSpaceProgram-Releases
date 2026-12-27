@@ -10,7 +10,7 @@ It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgr
 
 https://github.com/user-attachments/assets/2f151a47-f48d-45ca-8c58-9f309b523eff
 
-The trailer was filmed in the game. There's also a [1080p60 file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.20.0/CombatSpaceProgram-trailer.mp4), 172 MB.
+The trailer was filmed in the game. It's [on YouTube](https://youtu.be/CfwMSMzqfYw) too, and there's a [1080p60 file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.20.0/CombatSpaceProgram-trailer.mp4), 172 MB.
 
 ## What the physics does to you
 
