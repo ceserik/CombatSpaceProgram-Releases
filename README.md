@@ -6,9 +6,9 @@ No stupid game rules, only the laws of physics.
 
 It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip).
 
-[![Watch the trailer on YouTube](img/trailer.jpg)](https://youtu.be/CfwMSMzqfYw)
+[![Watch the trailer on YouTube](img/trailer.jpg)](https://youtu.be/YU-fR-Rszuc)
 
-The trailer was filmed in the game. It's [on YouTube](https://youtu.be/CfwMSMzqfYw) in 1080p60, and you can also get the [original file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.20.0/CombatSpaceProgram-trailer.mp4), 172 MB.
+The trailer was filmed in the game. It's [on YouTube](https://youtu.be/YU-fR-Rszuc) in 1080p60, and you can also get the [original file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.23.0/CombatSpaceProgram-trailer.mp4), 203 MB.
 
 I have made this game because the games I used to play a lot (War Thunder, World of Tanks, Kerbal space program, Battlestar Galactica Online) always had aspects I disliked. Therefore I took the best parts and removed all the annoying concepts.
 
