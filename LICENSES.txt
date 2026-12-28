@@ -8,7 +8,7 @@ every copy. They cover those parts, not the game itself.
   3. .NET runtime                 MIT licence, https://dotnet.microsoft.com
   4. Parts inside .NET            various, listed one by one
   5. LiteNetLib                   MIT licence, https://github.com/RevenantX/LiteNetLib
-  6. B612 font                    SIL Open Font License 1.1
+  6. B612 and B612 Mono fonts     SIL Open Font License 1.1
   7. Star map and photographs     NASA, its centers and STScI
   8. Android app only: AndroidX and Kotlin libraries, Copyright The Android Open Source Project and
      JetBrains s.r.o. and Kotlin contributors, Apache License 2.0 (its text is in section 2); LLVM C++ library,
@@ -4310,7 +4310,7 @@ SOFTWARE.
 
 
 ================================================================================
-6. B612 font
+6. B612 and B612 Mono fonts
 ================================================================================
 
 Copyright 2012 The B612 Project Authors (https://github.com/polarsys/b612)

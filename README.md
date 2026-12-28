@@ -27,7 +27,7 @@ Rockets can be fully customized too:
 
 1. Amount of explosive in the warhead
 2. Size of the motor
-3. Steering
+3. Burn speed
 4. Radar
 5. Width
 
