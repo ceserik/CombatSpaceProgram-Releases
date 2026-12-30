@@ -10,18 +10,18 @@ It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgr
 
 The trailer was filmed in the game. It's [on YouTube](https://youtu.be/YU-fR-Rszuc) in 1080p60, and you can also get the [original file](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/download/v0.23.0/CombatSpaceProgram-trailer.mp4), 203 MB.
 
-I have made this game because the games I used to play a lot (War Thunder, World of Tanks, Kerbal space program, Battlestar Galactica Online) always had aspects I disliked. Therefore I took the best parts and removed all the annoying concepts.
+I have made this game because the games I used to play a lot (War Thunder, World of Tanks, Kerbal Space Program, Battlestar Galactica Online) always had aspects I disliked. Therefore I took the best parts and removed all the annoying concepts.
 
-This game is 0% pay to win, no tech tree, no premiums, no repairs and in game currency, it is just you, your skill and the ship you created from scratch. This game allows you to modify every parameter of your spaceship (only limited by the laws of physics) for example bullets can be fully customized:
+This game is 0% pay to win, no tech tree, no premiums, no repairs and no in-game currency. It is just you, your skill and the ship you created from scratch. This game allows you to modify every parameter of your spaceship (only limited by the laws of physics). For example, bullets can be fully customized:
 
 1. Amount of explosive filler
 2. Amount of gunpowder
 3. Tracer compound
-4. caliber
+4. Caliber
 
 ![Designing a bullet](img/bullet-designer.jpg)
 
-So if you don't like the default bullets you can always modify the to your liking, this is true for every spaceship component.
+So if you don't like the default bullets, you can always modify them to your liking. This is true for every spaceship component.
 
 Rockets can be fully customized too:
 
@@ -33,11 +33,9 @@ Rockets can be fully customized too:
 
 ![Designing a rocket](img/rocket-designer.jpg)
 
-So if you don't like the default rockets you can always modify them to your liking. You can make a torpedo with a huge warhead or a long range rocket that is mostly motor. Everything has a price, the rocket can steer only while the motor burns, a wider rocket carries more but fewer of them fit in the rack, and without its own radar the rocket needs the radar of your ship all the way to the target.
-
 ![A torpedo and a long range rocket](img/two-rockets.jpg)
 
-In other games were i liked that you could build your own ships, i really dislieked the block approach. Here ships are build from parametric strcutural parts, which can be parametrized to take any shape, you dont have to mess with blocks.
+In other games where I liked that you could build your own ships, I really disliked the block approach. Here ships are built from parametric structural parts, which can be parametrized to take any shape. You don't have to mess with blocks.
 
 ![One hull part pulled into different shapes](img/any-shape.gif)
 
