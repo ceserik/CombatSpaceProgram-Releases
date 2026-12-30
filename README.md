@@ -4,7 +4,7 @@ No stupid game rules, only the laws of physics.
 
 ![A fighter in front of Jupiter](img/hero.jpg)
 
-It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-macos.zip).
+It's free. Download it for [Windows](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-launcher-windows.zip), [Linux](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-launcher-linux.zip) or [macOS](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest/download/CombatSpaceProgram-launcher-macos.zip).
 
 [![Watch the trailer on YouTube](img/trailer.jpg)](https://youtu.be/YU-fR-Rszuc)
 
@@ -43,13 +43,15 @@ In other games were i liked that you could build your own ships, i really dislie
 
 ## Installing
 
-Unzip it and run it, there's no installer. The controls are in HOW-TO-PLAY.txt, and F1 shows them in the game.
+Unzip it and run it, there's no installer. What you get is a small launcher. It downloads the game and starts it, and when there's a new version it gets that too. F1 shows the controls in the game.
 
-Windows will probably complain that it doesn't know the program, because the game isn't signed. Click More info and then Run anyway.
+Windows will probably complain that it doesn't know the program, because it isn't signed. Click More info and then Run anyway.
 
 On macOS, try to open the app once, then go to System Settings > Privacy & Security, scroll down and press Open Anyway. If it claims the app is damaged, run `xattr -cr` on it in Terminal.
 
-If nothing happens on Linux, do `chmod +x CombatSpaceProgram.x86_64`.
+If nothing happens on Linux, do `chmod +x CombatSpaceProgram-Launcher.x86_64`.
+
+If the launcher gives you trouble, the game itself is on the [releases page](https://github.com/ceserik/CombatSpaceProgram-Releases/releases/latest) too, in the zips without "launcher" in the name.
 
 Everyone in a match needs the same version of the game.
 
