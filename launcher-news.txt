@@ -5,5 +5,5 @@
 Download from: github
 
 # What players read in the launcher, up to about 40 words. Nothing under this line: no message.
-Message: Hello players, this is test of message
+Message:
 
