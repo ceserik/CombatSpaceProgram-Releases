@@ -1,0 +1,9 @@
+# The launcher reads this every time it starts. Change it here on GitHub with the pencil, then Commit changes.
+# It counts about five minutes later. Lines that begin with # are only for you.
+
+# Where the launcher gets the game: github, calypso, or the address of another server of yours
+Download from: github
+
+# What players read in the launcher, up to about 40 words. Nothing under this line: no message.
+Message:
+
